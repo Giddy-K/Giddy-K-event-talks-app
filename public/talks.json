@@ -1,0 +1,45 @@
+
+[
+  {
+    "title": "The Future of Artificial Intelligence",
+    "speakers": ["Jane Doe"],
+    "categories": ["AI", "Machine Learning"],
+    "duration": 60,
+    "description": "A deep dive into the latest advancements in AI and what to expect in the coming years."
+  },
+  {
+    "title": "Building Scalable Web Applications",
+    "speakers": ["John Smith", "Peter Jones"],
+    "categories": ["Web Development", "Scalability"],
+    "duration": 60,
+    "description": "Learn how to design and build web applications that can handle millions of users."
+  },
+  {
+    "title": "Cybersecurity in the Modern Age",
+    "speakers": ["Alice Williams"],
+    "categories": ["Cybersecurity"],
+    "duration": 60,
+    "description": "An overview of the current cybersecurity landscape and how to protect your systems."
+  },
+  {
+    "title": "The Rise of Quantum Computing",
+    "speakers": ["Bob Brown"],
+    "categories": ["Quantum Computing", "Future Tech"],
+    "duration": 60,
+    "description": "Explore the principles of quantum computing and its potential impact on technology."
+  },
+  {
+    "title": "DevOps and Continuous Delivery",
+    "speakers": ["Charlie Davis", "Diana Miller"],
+    "categories": ["DevOps", "CI/CD"],
+    "duration": 60,
+    "description": "Best practices for implementing DevOps and a continuous delivery pipeline."
+  },
+  {
+    "title": "The Ethics of Technology",
+    "speakers": ["Eve Wilson"],
+    "categories": ["Ethics", "Technology"],
+    "duration": 60,
+    "description": "A discussion on the ethical implications of new technologies and our responsibilities as developers."
+  }
+]
